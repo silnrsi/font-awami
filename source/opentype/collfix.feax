@@ -302,6 +302,12 @@ lookup CollFixDiacUpper {
 	ignore sub @AlefForms @MarkUpper	@FehIniForms @DotWideU'	[@AlefFinForms @LamFinForms @KafFinForms];
 	sub		@AlefForms @MarkUpper	@FehIniForms @DotWideU' lookup _ShiftW200  @Finals;
 
+	# beh + reh
+	sub absBehIni.re @DotNarrowU		absRehFin._jkl' @MarkUpper' lookup _ShiftW200;
+	sub absBehIni.re @DotNarrowU @Mark	absRehFin._jkl' @MarkUpper' lookup _ShiftW200;
+	sub absBehIni.re @DotWideU			absRehFin._jkl  @MarkUpper' lookup _ShiftW300;
+	sub absBehIni.re @DotWideU   @Mark	absRehFin._jkl  @MarkUpper' lookup _ShiftW300;
+
 	# beh + kaf
 
 	sub [absBehIni absBehMed absBehMed.kf_wide]  @DotFlatU' lookup _ShiftS200
@@ -323,10 +329,21 @@ lookup CollFixDiacUpper {
 	sub absBehIni.bere  @NuqtaLikeUpper' lookup _ShiftS100	absBehMed.re' @Diac' @Any' lookup _ShiftN200W100;
 
 	# beh + beh
-	sub absBehIni.beM2	@MarkUpper' lookup _ShiftN100		absBehMed.benn'	@MarkUpper'	@Any' lookup _ShiftS100W100;
+	sub absBehIni.beM2	@MarkUpper' lookup _ShiftN100			absBehMed.benn'	@MarkUpper'	@Any' lookup _ShiftS100W100;
+	sub absBehIni.beM2	@MarkUpper' lookup _ShiftN100 @Mark'	absBehMed.benn'	@MarkUpper'	@Any' lookup _ShiftS100W100;
+
+	sub absBehIni.bere	@MarkUpper' lookup _ShiftE100			absBehMed.re'	@MarkUpper' @Any' lookup _ShiftW100;
+	sub absBehIni.bere	@MarkUpper' lookup _ShiftE100 @Mark'	absBehMed.re'	@MarkUpper' @Any' lookup _ShiftW100;
+
+	# beh + meem
+	sub absBehIni.mm	@MarkUpper' lookup _ShiftE200			@MeemMedForms @MarkUpper;
+	sub absBehIni.mm	@MarkUpper' lookup _ShiftE200 @Mark		@MeemMedForms @MarkUpper;
 
 	# beh + waw
 	sub absBehMed.qf @DiacUpper' lookup _ShiftN400 absWawFin' [_smallV absVowelSmallV]' @Any' lookup _ShiftS100;
+
+	sub absBehIni.qf @MarkUpper' lookup _ShiftN200 absWawFin' @MarkUpper' @Any' lookup _ShiftW100;
+	#sub absBehIni.qf _smallTah' lookup _ShiftN200 absWawFin' nlqUltaPesh' bogus' lookup _ShiftW100;
 
 	# jeem
 	sub absJeemMed	@DiacUpper'	lookup _ShiftE200		[absAlefFin @LamMedForms @LamFinForms @KafMedForms @KafFinForms @KafMedBase_sub];
@@ -422,6 +439,9 @@ lookup CollFixDiacLower {
 
 	sub absBehMed @NuqtaLikeLower  [@LamMedForms @KafMedForms]  @DiacLower' lookup _ShiftS400;
 
+	# beh + final heh-goal
+	sub absBehIni.hgF @MarkLower' lookup _ShiftE200	absHehGoalFin' @MarkLower' lookup _ShiftW400;
+
 	# jeem + kaf/lam + yeh
 	sub absJeemIni @NuqtaLikeLower [absKehehMed.ch absGafMed.ch] @Diac' lookup _ShiftS600W100;
 
@@ -433,6 +453,10 @@ lookup CollFixDiacLower {
 
 	# feh
 	sub absFehIni.be @DiacLower' lookup _ShiftS400  absBehMed.sd'  @NuqtaLikeLower' @Any' lookup _ShiftW200;
+
+	# lam/kaf + jeem
+	sub [absLamMed.jm absKehehMed.jm absGafMed.jm absKehehMed.jm_base] @MarkLower 
+													absJeemFin [_dot1l _dot2l _dot3l]' lookup _ShiftS200W100;
 
 	# meem
 	sub absMeemIni.benn  @DiacLower' lookup _ShiftS500E200	absBehMed.nn_hgbm  @NuqtaLikeLower;

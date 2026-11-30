@@ -181,6 +181,7 @@ lookup IgnoreInvisibles {
 # We can do this because we always know their vertical position.
 # (You'd think this would be faster than running the algorithm, but maybe not. At any rate it gives 
 # better results.)
+
 lookup HardCodeIsolatesPostMark {
 	lookupflag UseMarkFilteringSet [@KwMarker @MarkUpper
 									@KBlock ];  # ignore lookup when case has already been handled
@@ -913,6 +914,9 @@ lookup HandFixUpper {
 	sub [mkAlef mkAlefMaddaAbove mkAlefFin mkAlefFin._lm]	kw0'  			mkBehIni	@MarkUpper	@MarkUpper	mkAlefFin	by	kwN200;
 	sub [mkAlef mkAlefMaddaAbove mkAlefFin mkAlefFin._lm]	kw0' @MarkUpper	mkBehIni	@MarkUpper				mkAlefFin	by	kwN200;
 	sub [mkAlef mkAlefMaddaAbove mkAlefFin mkAlefFin._lm]	kw0' @MarkUpper	mkBehIni	@MarkUpper	@MarkUpper	mkAlefFin	by	kwN200;
+
+	# TODO: maybe only add this space for certain wider diacritics? Right now we do it for all.
+	sub [mkAlef mkAlefFin mkAlefFin._lm]  kw0' @MarkUpper	@KernBaseMarkIni @MarkUpper		by	kwN100;
 
 } HandFixUpper;
 

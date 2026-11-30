@@ -278,6 +278,7 @@ lookup AddDottedCircle4Diac {
 	#lookupflag UseMarkFilteringSet [@Mark graphemejoinercomb];
 	lookupflag 0;
 	ignore sub @AllBases @DiacNeedingDottedCircle';
+	ignore sub nlqArabicHamza @DiacNeedingDottedCircle';	# not a normal contextual form, but still a base
 	ignore sub @Mark @DiacNeedingDottedCircle';
 	ignore sub graphemejoinercomb @DiacNeedingDottedCircle';
 
