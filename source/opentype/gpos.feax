@@ -243,8 +243,8 @@ feature mark {
 lookup AttachKafTop {
 		lookupflag UseMarkFilteringSet @KafTopMarks;
 #		pos		base gKafMedJm_base		mark @_kafTop_bj;
-		pos		base @kafTop					mark @_kafTop;
-		pos		base @kafTop_bj				mark @_kafTop_bj;
+		pos		base @kafTop			mark @_kafTop;
+		pos		base @kafTop_bj			mark @_kafTop_bj;
 } AttachKafTop;
 
 
@@ -509,7 +509,7 @@ lookup AttRing2Mark {
 
 feature kern {		# kern feature continued from above
 
-lookup ShiftNuqtasNS {
+lookup ShiftMarksNS {
 	lookupflag UseMarkFilteringSet [@Shiftable @CfMarkerNS];
 	pos @Shiftable' <0  100 0 0> cfN100;
 	pos @Shiftable' <0  200 0 0> cfN200;
@@ -526,9 +526,9 @@ lookup ShiftNuqtasNS {
 	pos @Shiftable' <0 -500 0 0> cfS500;
 	pos @Shiftable' <0 -600 0 0> cfS600;
 	pos @Shiftable' <0 -700 0 0> cfS700;
-} ShiftNuqtasNS;
+} ShiftMarksNS;
 
-lookup ShiftNuqtasEW {
+lookup ShiftMarksEW {
 	lookupflag UseMarkFilteringSet [@Shiftable @CfMarkerEW];
 	pos @Shiftable' < 100 0 0 0> cfE100;
 	pos @Shiftable' < 200 0 0 0> cfE200;
@@ -541,7 +541,7 @@ lookup ShiftNuqtasEW {
 	pos @Shiftable' <-300 0 0 0> cfW300;
 	pos @Shiftable' <-400 0 0 0> cfW400;
 	pos @Shiftable' <-500 0 0 0> cfW500;
-} ShiftNuqtasEW;
+} ShiftMarksEW;
 
 
 @HonorificNearMUpper = [absHah @JeemComposed_sub @JeemFinForms absTah @TahComposed_sub @TahFinForms 
