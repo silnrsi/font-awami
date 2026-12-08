@@ -354,6 +354,7 @@ lookup TreatBasesAsMarks_altKaf {   # separate lookup due to absKehehMed.by exis
 	lookupflag IgnoreMarks;
 	sub @KehehIniBase_sub	by	@KehehKernBaseMarkIni_base;
 	sub @KehehMedBase_sub	by	@KehehKernBaseMarkMed_base;
+	sub absGafIni.mm_short	by	mkGafIni.mm_short;
 } TreatBasesAsMarks_altKaf;
 
 
@@ -942,9 +943,10 @@ lookup RestoreBases {
 } RestoreBases;
 
 lookup RestoreBases_altKaf {  # separate lookup due to mkKehehMed.by existing in two classes
-	lookupflag UseMarkFilteringSet [@KehehKernBaseMarkIni_base @KehehKernBaseMarkMed_base];
+	lookupflag UseMarkFilteringSet [@KehehKernBaseMarkIni_base @KehehKernBaseMarkMed_base mkGafIni.mm_short];
 	sub @KehehKernBaseMarkIni_base	by	@KehehIniBase_sub;
 	sub @KehehKernBaseMarkMed_base	by	@KehehMedBase_sub;
+	sub mkGafIni.mm_short			by	absGafIni.mm_short;
 } RestoreBases_altKaf;
 
 
